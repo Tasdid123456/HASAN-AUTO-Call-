@@ -83,17 +83,17 @@ public class AdminMainActivity extends AppCompatActivity {
 
         findViewById(R.id.btnAdminApproveAll).setOnClickListener(v -> {
             if (!ensureLoggedIn()) return;
-            runAdminMutation("POST", SYNC_API_URL + "/approve-all", "{"minutes":60}", "All pending phones approved");
+            runAdminMutation("POST", SYNC_API_URL + "/approve-all", "{\"minutes\":60}", "All pending phones approved");
         });
 
         findViewById(R.id.btnAdminAllOn).setOnClickListener(v -> {
             if (!ensureLoggedIn()) return;
-            runAdminMutation("POST", SYNC_API_URL + "/bulk", "{"mode":"all_time_on"}", "All phones set to All-Time ON");
+            runAdminMutation("POST", SYNC_API_URL + "/bulk", "{\"mode\":\"all_time_on\"}", "All phones set to All-Time ON");
         });
 
         findViewById(R.id.btnAdminAllOff).setOnClickListener(v -> {
             if (!ensureLoggedIn()) return;
-            runAdminMutation("POST", SYNC_API_URL + "/bulk", "{"mode":"all_time_off"}", "All phones turned OFF");
+            runAdminMutation("POST", SYNC_API_URL + "/bulk", "{\"mode\":\"all_time_off\"}", "All phones turned OFF");
         });
 
         tvSummary.setOnClickListener(v -> {
@@ -294,13 +294,13 @@ public class AdminMainActivity extends AppCompatActivity {
 
             if ("pending".equals(d.status)) {
                 actions.addView(makeBtn("APPROVE", "#16A34A", v ->
-                    runAdminMutation("POST", SYNC_API_URL + "/" + d.id + "/approve", "{"minutes":60}", d.name + " approved")));
+                    runAdminMutation("POST", SYNC_API_URL + "/" + d.id + "/approve", "{\"minutes\":60}", d.name + " approved")));
             }
             actions.addView(makeBtn("SET TIME (10m+)", "#0284C7", v -> showDeviceControlDialog(d)));
             actions.addView(makeBtn("ALL ON", "#059669", v ->
-                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{"action":"all_time_on"}", d.name + " set All-Time ON")));
+                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{\"action\":\"all_time_on\"}", d.name + " set All-Time ON")));
             actions.addView(makeBtn("OFF", "#DC2626", v ->
-                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{"action":"all_time_off"}", d.name + " turned OFF")));
+                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{\"action\":\"all_time_off\"}", d.name + " turned OFF")));
 
             row.addView(title);
             row.addView(sub);
@@ -337,12 +337,12 @@ public class AdminMainActivity extends AppCompatActivity {
             .setPositiveButton("Set Minutes", (dialog, which) -> {
                 int mins = 10;
                 try { mins = Math.max(10, Integer.parseInt(input.getText().toString().trim())); } catch (Exception ignored) {}
-                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{"action":"set_duration","minutes":" + mins + "}", "Timer set: " + mins + " min");
+                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{\"action\":\"set_duration\",\"minutes\":" + mins + "}", "Timer set: " + mins + " min");
             })
             .setNeutralButton("All-Time ON", (dialog, which) ->
-                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{"action":"all_time_on"}", d.name + " set All-Time ON"))
+                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{\"action\":\"all_time_on\"}", d.name + " set All-Time ON"))
             .setNegativeButton("All-Time OFF", (dialog, which) ->
-                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{"action":"all_time_off"}", d.name + " turned OFF"))
+                runAdminMutation("PATCH", SYNC_API_URL + "/" + d.id, "{\"action\":\"all_time_off\"}", d.name + " turned OFF"))
             .show();
     }
 
