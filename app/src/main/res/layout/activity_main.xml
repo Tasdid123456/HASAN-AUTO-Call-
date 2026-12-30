@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#040812"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- Animated HASAN AUTO CALL Banner -->
+    <TextView
+        android:id="@+id/tvAnimatedTitle"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="#0B1120"
+        android:gravity="center"
+        android:text="𝗛𝗔𝗦𝗔𝗡 𝗔𝗨𝗧𝗢 𝗖𝗔𝗟𝗟"
+        android:textColor="#38BDF8"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Master Bar: ALL CALL | CALL END | 𝗛𝗔𝗦𝗔𝗡 𝗠𝗜𝗖𝗞 Slider -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="2dp">
+
+        <Button
+            android:id="@+id/btnAllCall"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:backgroundTint="#16A34A"
+            android:text="ALL CALL"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnAllEnd"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="#DC2626"
+            android:text="CALL END"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1.15"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvHasanMickLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="𝗛𝗔𝗦𝗔𝗡 𝗠𝗜𝗖𝗞: 12.0x"
+                android:textColor="#FBBF24"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <SeekBar
+                android:id="@+id/sbHasanMickBoost"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:progressTint="#14B8A6"
+                android:thumbTint="#2DD4BF" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Row 1: Box 1 & Box 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_box_cyan"
+            android:orientation="vertical"
+            android:padding="3dp">
+
+            <!-- Row 1: ID + MSG + Login -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="3dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#065F46" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="ID 1" android:textColor="#6EE7B7" android:textSize="9sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:background="#0284C7" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="MSG" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <Button android:id="@+id/btnLogin1" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#92400E" android:paddingHorizontal="8dp" android:text="Login" android:textColor="#FDE68A" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 2: Back / Forward / Reload / URL -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnBack1" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="←" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnFwd1" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="→" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnReload1" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="↻" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <EditText android:id="@+id/etUrl1" android:layout_width="0dp" android:layout_height="22dp" android:layout_weight="1" android:background="#1E293B" android:imeOptions="actionGo" android:inputType="textUri" android:paddingHorizontal="5dp" android:singleLine="true" android:text="https://www.messenger.com/" android:textColor="#E2E8F0" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 3: DESK / Zoom / Speaker / CALL / END -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnDesk1" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="4dp" android:text="DESK ON" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnZoomOut1" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="-" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <TextView android:id="@+id/tvZoom1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:textColor="#FFFFFF" android:textSize="8sp" />
+                <Button android:id="@+id/btnZoomIn1" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="+" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <Button android:id="@+id/btnSpeaker1" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#0D9488" android:paddingHorizontal="4dp" android:text="SPK" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnCall1" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="5dp" android:text="CALL" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnEnd1" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#DC2626" android:paddingHorizontal="5dp" android:text="END" android:textColor="#FFFFFF" android:textSize="7sp" />
+            </LinearLayout>
+
+            <WebView
+                android:id="@+id/webViewBox1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:background="#06121E"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="5dp"
+                android:text="Isolated ID 1 · Enter Messenger Account"
+                android:textColor="#34D399"
+                android:textSize="8sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_box_cyan"
+            android:orientation="vertical"
+            android:padding="3dp">
+
+            <!-- Row 1: ID + MSG + Login -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="3dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#065F46" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="ID 2" android:textColor="#6EE7B7" android:textSize="9sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:background="#0284C7" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="MSG" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <Button android:id="@+id/btnLogin2" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#92400E" android:paddingHorizontal="8dp" android:text="Login" android:textColor="#FDE68A" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 2: Back / Forward / Reload / URL -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnBack2" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="←" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnFwd2" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="→" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnReload2" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="↻" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <EditText android:id="@+id/etUrl2" android:layout_width="0dp" android:layout_height="22dp" android:layout_weight="1" android:background="#1E293B" android:imeOptions="actionGo" android:inputType="textUri" android:paddingHorizontal="5dp" android:singleLine="true" android:text="https://www.messenger.com/" android:textColor="#E2E8F0" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 3: DESK / Zoom / Speaker / CALL / END -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnDesk2" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="4dp" android:text="DESK ON" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnZoomOut2" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="-" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <TextView android:id="@+id/tvZoom2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:textColor="#FFFFFF" android:textSize="8sp" />
+                <Button android:id="@+id/btnZoomIn2" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="+" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <Button android:id="@+id/btnSpeaker2" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#0D9488" android:paddingHorizontal="4dp" android:text="SPK" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnCall2" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="5dp" android:text="CALL" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnEnd2" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#DC2626" android:paddingHorizontal="5dp" android:text="END" android:textColor="#FFFFFF" android:textSize="7sp" />
+            </LinearLayout>
+
+            <WebView
+                android:id="@+id/webViewBox2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:background="#06121E"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="5dp"
+                android:text="Isolated ID 2 · Enter Messenger Account"
+                android:textColor="#34D399"
+                android:textSize="8sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Row 2: Box 3 & Box 4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_box_cyan"
+            android:orientation="vertical"
+            android:padding="3dp">
+
+            <!-- Row 1: ID + MSG + Login -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="3dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#065F46" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="ID 3" android:textColor="#6EE7B7" android:textSize="9sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:background="#0284C7" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="MSG" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <Button android:id="@+id/btnLogin3" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#92400E" android:paddingHorizontal="8dp" android:text="Login" android:textColor="#FDE68A" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 2: Back / Forward / Reload / URL -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnBack3" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="←" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnFwd3" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="→" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnReload3" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="↻" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <EditText android:id="@+id/etUrl3" android:layout_width="0dp" android:layout_height="22dp" android:layout_weight="1" android:background="#1E293B" android:imeOptions="actionGo" android:inputType="textUri" android:paddingHorizontal="5dp" android:singleLine="true" android:text="https://www.messenger.com/" android:textColor="#E2E8F0" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 3: DESK / Zoom / Speaker / CALL / END -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnDesk3" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="4dp" android:text="DESK ON" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnZoomOut3" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="-" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <TextView android:id="@+id/tvZoom3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:textColor="#FFFFFF" android:textSize="8sp" />
+                <Button android:id="@+id/btnZoomIn3" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="+" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <Button android:id="@+id/btnSpeaker3" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#0D9488" android:paddingHorizontal="4dp" android:text="SPK" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnCall3" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="5dp" android:text="CALL" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnEnd3" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#DC2626" android:paddingHorizontal="5dp" android:text="END" android:textColor="#FFFFFF" android:textSize="7sp" />
+            </LinearLayout>
+
+            <WebView
+                android:id="@+id/webViewBox3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:background="#06121E"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="5dp"
+                android:text="Isolated ID 3 · Enter Messenger Account"
+                android:textColor="#34D399"
+                android:textSize="8sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_box_cyan"
+            android:orientation="vertical"
+            android:padding="3dp">
+
+            <!-- Row 1: ID + MSG + Login -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="3dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="#065F46" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="ID 4" android:textColor="#6EE7B7" android:textSize="9sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:background="#0284C7" android:paddingHorizontal="6dp" android:paddingVertical="1dp" android:text="MSG" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <Button android:id="@+id/btnLogin4" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#92400E" android:paddingHorizontal="8dp" android:text="Login" android:textColor="#FDE68A" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 2: Back / Forward / Reload / URL -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="26dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnBack4" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="←" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnFwd4" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="→" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <Button android:id="@+id/btnReload4" android:layout_width="22dp" android:layout_height="22dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="↻" android:textColor="#CBD5E1" android:textSize="11sp" />
+                <EditText android:id="@+id/etUrl4" android:layout_width="0dp" android:layout_height="22dp" android:layout_weight="1" android:background="#1E293B" android:imeOptions="actionGo" android:inputType="textUri" android:paddingHorizontal="5dp" android:singleLine="true" android:text="https://www.messenger.com/" android:textColor="#E2E8F0" android:textSize="8sp" />
+            </LinearLayout>
+
+            <!-- Row 3: DESK / Zoom / Speaker / CALL / END -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:gravity="center_vertical" android:paddingHorizontal="2dp">
+                <Button android:id="@+id/btnDesk4" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="4dp" android:text="DESK ON" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnZoomOut4" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="-" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <TextView android:id="@+id/tvZoom4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:textColor="#FFFFFF" android:textSize="8sp" />
+                <Button android:id="@+id/btnZoomIn4" android:layout_width="20dp" android:layout_height="24dp" android:minWidth="0dp" android:background="@android:color/transparent" android:padding="0dp" android:text="+" android:textColor="#FFFFFF" android:textSize="12sp" />
+                <Button android:id="@+id/btnSpeaker4" android:layout_width="wrap_content" android:layout_height="24dp" android:minWidth="0dp" android:backgroundTint="#0D9488" android:paddingHorizontal="4dp" android:text="SPK" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnCall4" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#16A34A" android:paddingHorizontal="5dp" android:text="CALL" android:textColor="#FFFFFF" android:textSize="7sp" />
+                <Button android:id="@+id/btnEnd4" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginStart="2dp" android:minWidth="0dp" android:backgroundTint="#DC2626" android:paddingHorizontal="5dp" android:text="END" android:textColor="#FFFFFF" android:textSize="7sp" />
+            </LinearLayout>
+
+            <WebView
+                android:id="@+id/webViewBox4"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:background="#06121E"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="5dp"
+                android:text="Isolated ID 4 · Enter Messenger Account"
+                android:textColor="#34D399"
+                android:textSize="8sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
