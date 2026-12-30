@@ -40,8 +40,8 @@ import java.util.concurrent.Executors;
  */
 public class AdminMainActivity extends AppCompatActivity {
 
-    public static final String SYNC_ORIGIN = "https://ais-pre-ok7jov252v7zzbzl25d2ss-434932906925.asia-northeast1.run.app";
-    public static final String SYNC_API_URL = "https://ais-pre-ok7jov252v7zzbzl25d2ss-434932906925.asia-northeast1.run.app/api/devices";
+    public static final String SYNC_ORIGIN = "https://hasan-auto-call-997.ai.studio";
+    public static final String SYNC_API_URL = "https://hasan-auto-call-997.ai.studio/api/devices";
 
     static class DeviceRecord {
         String id;
