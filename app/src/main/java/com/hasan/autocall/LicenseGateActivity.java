@@ -29,11 +29,11 @@ import java.util.concurrent.Executors;
 /**
  * 21. LicenseGateActivity.java
  * Auto-registers this phone with the live 𝗔𝗨𝗧𝗢 𝗖𝗔𝗟𝗟 𝗔𝗗𝗠𝗜𝗡 𝗛𝗔𝗦𝗔𝗡 server
- * (https://ais-pre-ok7jov252v7zzbzl25d2ss-434932906925.asia-northeast1.run.app/api/devices) and unlocks MainActivity automatically once approved.
+ * (https://hasan-auto-call-997.ai.studio/api/devices) and unlocks MainActivity automatically once approved.
  */
 public class LicenseGateActivity extends AppCompatActivity {
 
-    public static final String SYNC_API_URL = "https://ais-pre-ok7jov252v7zzbzl25d2ss-434932906925.asia-northeast1.run.app/api/devices";
+    public static final String SYNC_API_URL = "https://hasan-auto-call-997.ai.studio/api/devices";
 
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
     private final Handler handler = new Handler(Looper.getMainLooper());
